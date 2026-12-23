@@ -2,7 +2,7 @@
 
 **IT Support Engineer · Hardware & Print Systems**
 
-Amman, Jordan · [yousefmufeh@gmail.com](mailto:yousefmufeh@gmail.com)
+Amman, Jordan · [yousefmufeh@gmail.com](mailto:yousefmufeh@gmail.com) · [CV (PDF)](./Yousef_Mufleh_CV_2026.pdf)
 
 ---
 
